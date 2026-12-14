@@ -1,0 +1,42 @@
+# Office CRM Web App (iPhone / iPad): publishes the newest Office-CRM-iOS-WebApp-*.zip attached to a Release on GitHub Pages
+name: Office CRM Web App
+on:
+  release:
+    types: [published, edited]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Download the newest web app from Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          LINE=$(gh api "repos/$REPO/releases?per_page=100" --jq '.[] | select(.draft | not) | .assets[] | select(.name | test("^Office-CRM-iOS-WebApp-.*\\.zip$")) | .name + " " + .url' | sort -V | tail -n 1)
+          if [ -z "$LINE" ]; then echo "No Office-CRM-iOS-WebApp-*.zip found in Releases"; exit 1; fi
+          echo "Publishing ${LINE%% *}"
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/octet-stream" -o web.zip "${LINE#* }"
+          mkdir _x && unzip -q web.zip -d _x
+          W=$(dirname "$(find _x -path '*/web/index.html' | head -n 1)")
+          cp -a "$W" _site
+          test -f _site/index.html && test -f _site/version.json
+          echo "Version: $(cat _site/version.json)"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
