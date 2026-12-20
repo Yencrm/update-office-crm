@@ -1,0 +1,31 @@
+{
+  "version": "1.7.4",
+  "mandatory": true,
+  "url": {
+    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.4/Office-CRM-by-Nguyen-Yen-Installer.pkg",
+    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.4/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
+    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.4/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
+  },
+  "notes": {
+    "vi": "Phiên bản 1.7.4: biểu tượng mới; hiện \"Trang x / N\" ở cuối Word; tự nhớ chỗ đang đọc dở; thu nhỏ thì các trang xếp dạng lưới; tự nhận phông chữ vừa cài; đặt Office CRM làm ứng dụng mặc định; mở và chuyển PDF sang Word; mở và lưu giữ nguyên tệp .xls, .ppt, .rtf, .odt.",
+    "en": "Version 1.7.4: new icons; \"Page x of N\" in Word's status bar; reopens where you left off; pages tile in a grid when zoomed out; newly installed fonts appear at once; make Office CRM the default app; open PDFs as Word documents; open and keep .xls, .ppt, .rtf and .odt files in their own format."
+  },
+  "ios": {
+    "version": "1.7.4",
+    "mandatory": true,
+    "url": "https://testflight.apple.com/join/XXXXXXXX",
+    "notes": {
+      "vi": "Phiên bản 1.7.4 cho iPhone/iPad",
+      "en": "Version 1.7.4 for iPhone/iPad"
+    }
+  },
+  "android": {
+    "version": "1.7.4",
+    "mandatory": true,
+    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.4/Office-CRM-Android-1.7.4.apk",
+    "notes": {
+      "vi": "Phiên bản 1.7.4 cho Android",
+      "en": "Version 1.7.4 for Android"
+    }
+  }
+}
