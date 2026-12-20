@@ -1,31 +1,22 @@
 {
-  "version": "1.7.4",
+  "version": "1.7.5",
   "mandatory": true,
   "url": {
-    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.4/Office-CRM-by-Nguyen-Yen-Installer.pkg",
-    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.4/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
-    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.4/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
+    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.5/Office-CRM-by-Nguyen-Yen-Installer.pkg",
+    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.5/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
+    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.5/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
   },
   "notes": {
-    "vi": "Phiên bản 1.7.4: biểu tượng mới; hiện \"Trang x / N\" ở cuối Word; tự nhớ chỗ đang đọc dở; thu nhỏ thì các trang xếp dạng lưới; tự nhận phông chữ vừa cài; đặt Office CRM làm ứng dụng mặc định; mở và chuyển PDF sang Word; mở và lưu giữ nguyên tệp .xls, .ppt, .rtf, .odt.",
-    "en": "Version 1.7.4: new icons; \"Page x of N\" in Word's status bar; reopens where you left off; pages tile in a grid when zoomed out; newly installed fonts appear at once; make Office CRM the default app; open PDFs as Word documents; open and keep .xls, .ppt, .rtf and .odt files in their own format."
-  },
-  "ios": {
-    "version": "1.7.4",
-    "mandatory": true,
-    "url": "https://testflight.apple.com/join/XXXXXXXX",
-    "notes": {
-      "vi": "Phiên bản 1.7.4 cho iPhone/iPad",
-      "en": "Version 1.7.4 for iPhone/iPad"
-    }
+    "vi": "Phiên bản 1.7.5: thêm thẻ Tệp (File) như Office 365 — Trang đầu, Mới, Mở, Chia sẻ, Thông tin, Lưu, Lưu thành, In (có xem trước), Xuất, Đóng, Tài khoản, Tùy chọn; cửa sổ cập nhật chỉ còn hai nút Thoát và Cập nhật ngay.",
+    "en": "Version 1.7.5: new File tab as in Office 365 — Home, New, Open, Share, Info, Save, Save As, Print (with preview), Export, Close, Account, Options; the update window now has just Quit and Update Now."
   },
   "android": {
-    "version": "1.7.4",
+    "version": "1.7.5",
     "mandatory": true,
-    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.4/Office-CRM-Android-1.7.4.apk",
+    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.5/Office-CRM-Android-1.7.5.apk",
     "notes": {
-      "vi": "Phiên bản 1.7.4 cho Android",
-      "en": "Version 1.7.4 for Android"
+      "vi": "Phiên bản 1.7.5 cho Android: thêm thẻ Tệp (File) như Office 365.",
+      "en": "Version 1.7.5 for Android: new File tab as in Office 365."
     }
   }
 }
