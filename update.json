@@ -1,22 +1,22 @@
 {
-  "version": "1.7.5",
+  "version": "1.7.6",
   "mandatory": true,
   "url": {
-    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.5/Office-CRM-by-Nguyen-Yen-Installer.pkg",
-    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.5/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
-    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.5/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
+    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.6/Office-CRM-by-Nguyen-Yen-Installer.pkg",
+    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.6/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
+    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.6/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
   },
   "notes": {
-    "vi": "Phiên bản 1.7.5: thêm thẻ Tệp (File) như Office 365 — Trang đầu, Mới, Mở, Chia sẻ, Thông tin, Lưu, Lưu thành, In (có xem trước), Xuất, Đóng, Tài khoản, Tùy chọn; cửa sổ cập nhật chỉ còn hai nút Thoát và Cập nhật ngay.",
-    "en": "Version 1.7.5: new File tab as in Office 365 — Home, New, Open, Share, Info, Save, Save As, Print (with preview), Export, Close, Account, Options; the update window now has just Quit and Update Now."
+    "vi": "Phiên bản 1.7.6: sửa lỗi khi gộp trang (ẩn khoảng trắng giữa các trang) dòng chữ đầu trang bị nhô lên đè vào đường ngăn trang, nhất là ở danh sách đánh số.",
+    "en": "Version 1.7.6: fixes text riding up over the page divider when white space between pages is hidden, especially in numbered lists."
   },
   "android": {
-    "version": "1.7.5",
+    "version": "1.7.6",
     "mandatory": true,
-    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.5/Office-CRM-Android-1.7.5.apk",
+    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.6/Office-CRM-Android-1.7.6.apk",
     "notes": {
-      "vi": "Phiên bản 1.7.5 cho Android: thêm thẻ Tệp (File) như Office 365.",
-      "en": "Version 1.7.5 for Android: new File tab as in Office 365."
+      "vi": "Phiên bản 1.7.6: sửa lỗi chữ đè lên đường ngăn trang khi gộp trang.",
+      "en": "Version 1.7.6: fixes text over the page divider when pages are joined."
     }
   }
 }
