@@ -1,22 +1,22 @@
 {
-  "version": "1.7.6",
+ "version": "1.7.7",
+ "mandatory": true,
+ "url": {
+  "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.7/Office-CRM-by-Nguyen-Yen-Installer.pkg",
+  "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.7/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
+  "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.7/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
+ },
+ "notes": {
+  "vi": "Phiên bản 1.7.7: Trình chiếu mở tệp PowerPoint giữ đúng định dạng như Microsoft PowerPoint — phông chữ, màu, cỡ chữ của chủ đề; khung hình đúng hình dạng (187 hình mẫu và hình tự do); bảng, biểu đồ, SmartArt, nền, logo/đường kẻ của trang cái; hình WMF/EMF; tự co chữ vừa khung; lưu lại .pptx vẫn giữ định dạng.",
+  "en": "Version 1.7.7: Presentation opens PowerPoint files with their formatting intact — theme fonts, colours and sizes; exact shape outlines; tables, charts, SmartArt, backgrounds, master artwork; WMF/EMF pictures; shrink-text-on-overflow; saving back to .pptx keeps the formatting."
+ },
+ "android": {
+  "version": "1.7.7",
   "mandatory": true,
-  "url": {
-    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.6/Office-CRM-by-Nguyen-Yen-Installer.pkg",
-    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.6/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
-    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.6/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
-  },
+  "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.7/Office-CRM-Android-1.7.7.apk",
   "notes": {
-    "vi": "Phiên bản 1.7.6: sửa lỗi khi gộp trang (ẩn khoảng trắng giữa các trang) dòng chữ đầu trang bị nhô lên đè vào đường ngăn trang, nhất là ở danh sách đánh số.",
-    "en": "Version 1.7.6: fixes text riding up over the page divider when white space between pages is hidden, especially in numbered lists."
-  },
-  "android": {
-    "version": "1.7.6",
-    "mandatory": true,
-    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.6/Office-CRM-Android-1.7.6.apk",
-    "notes": {
-      "vi": "Phiên bản 1.7.6: sửa lỗi chữ đè lên đường ngăn trang khi gộp trang.",
-      "en": "Version 1.7.6: fixes text over the page divider when pages are joined."
-    }
+   "vi": "Phiên bản 1.7.7: Trình chiếu mở tệp PowerPoint giữ đúng định dạng như Microsoft PowerPoint — phông chữ, màu, cỡ chữ của chủ đề; khung hình đúng hình dạng (187 hình mẫu và hình tự do); bảng, biểu đồ, SmartArt, nền, logo/đường kẻ của trang cái; hình WMF/EMF; tự co chữ vừa khung; lưu lại .pptx vẫn giữ định dạng.",
+   "en": "Version 1.7.7: Presentation opens PowerPoint files with their formatting intact — theme fonts, colours and sizes; exact shape outlines; tables, charts, SmartArt, backgrounds, master artwork; WMF/EMF pictures; shrink-text-on-overflow; saving back to .pptx keeps the formatting."
   }
+ }
 }
