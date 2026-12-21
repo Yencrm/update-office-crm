@@ -1,22 +1,22 @@
 {
- "version": "1.7.8",
+ "version": "1.7.9",
  "mandatory": true,
  "url": {
-  "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.8/Office-CRM-by-Nguyen-Yen-Installer.pkg",
-  "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.8/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
-  "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.8/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
+  "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.9/Office-CRM-by-Nguyen-Yen-Installer.pkg",
+  "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.9/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
+  "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.9/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
  },
  "notes": {
-  "vi": "Phiên bản 1.7.8: thanh cuộn của danh sách trang chiếu (bên trái) giờ nắm kéo lên xuống được bằng chuột, bút hoặc ngón tay; danh sách không còn tự nhảy về trang đang chọn khi bạn đang cuộn.",
-  "en": "Version 1.7.8: the slide-list scroll bar can now be grabbed and dragged with a mouse, pen or finger; the list no longer jumps back to the current slide while you scroll."
+  "vi": "Phiên bản 1.7.9: kéo mép phải của danh sách trang chiếu ra/vào để đổi độ rộng (ảnh thu nhỏ to/nhỏ theo, nhấp đúp để về mặc định); thanh cuộn kéo được lên xuống bằng chuột, bút hoặc ngón tay.",
+  "en": "Version 1.7.9: drag the right edge of the slide list out or in to resize it (thumbnails follow; double-click resets); the scroll bar can be dragged with a mouse, pen or finger."
  },
  "android": {
-  "version": "1.7.8",
+  "version": "1.7.9",
   "mandatory": true,
-  "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.8/Office-CRM-Android-1.7.8.apk",
+  "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.7.9/Office-CRM-Android-1.7.9.apk",
   "notes": {
-   "vi": "Phiên bản 1.7.8: thanh cuộn của danh sách trang chiếu (bên trái) giờ nắm kéo lên xuống được bằng chuột, bút hoặc ngón tay; danh sách không còn tự nhảy về trang đang chọn khi bạn đang cuộn.",
-   "en": "Version 1.7.8: the slide-list scroll bar can now be grabbed and dragged with a mouse, pen or finger; the list no longer jumps back to the current slide while you scroll."
+   "vi": "Phiên bản 1.7.9: kéo mép phải của danh sách trang chiếu ra/vào để đổi độ rộng (ảnh thu nhỏ to/nhỏ theo, nhấp đúp để về mặc định); thanh cuộn kéo được lên xuống bằng chuột, bút hoặc ngón tay.",
+   "en": "Version 1.7.9: drag the right edge of the slide list out or in to resize it (thumbnails follow; double-click resets); the scroll bar can be dragged with a mouse, pen or finger."
   }
  }
 }
