@@ -1,22 +1,22 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "mandatory": true,
   "url": {
-    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.0/Office-CRM-by-Nguyen-Yen-Installer.pkg",
-    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.0/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
-    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.0/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
+    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.1/Office-CRM-by-Nguyen-Yen-Installer.pkg",
+    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.1/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
+    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.1/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe"
   },
   "notes": {
-    "vi": "Phiên bản 1.8.0 (Word): ruy-băng như Word 365 với tên nhóm và nút ↘ mở hộp thoại (Bộ nhớ tạm, Phông, Đoạn văn, Kiểu, Thiết lập trang, Chú thích cuối trang, Theo dõi); hộp thoại Phông có thẻ Nâng cao (co giãn, giãn cách, vị trí, kerning, OpenType); ngăn Bộ nhớ tạm, Editor, Phần bổ trợ, Tìm kiếm/Researcher, Khối địa chỉ, Dòng chào hỏi, Khớp trường, Kiểm tra lỗi trộn thư, Di chuyển trang, Xem song song, thẻ Trợ giúp; kéo đổi kích thước và di chuyển bảng; sửa lỗi ghim ruy-băng bị cách xa.",
-    "en": "Version 1.8.0 (Word): Word 365-style ribbon with group names and ↘ dialog launchers; Font dialog Advanced tab; Clipboard pane, Editor, Add-ins, Search/Researcher, Address Block, Greeting Line, Match Fields, Check for Errors, Page Movement, View Side by Side, Help tab; tables can be resized and moved by dragging; fixed the gap when the ribbon is pinned."
+    "vi": "Phiên bản 1.8.1 (Word): bấm chuột phải vào nút ✥ của bảng (hoặc nhấn giữ trên iPad/điện thoại) để mở thanh công cụ nhỏ và menu bảng như Word 365: Chèn, Xóa bảng, Phân bố đều hàng/cột, Kiểu đường viền, Tự khớp, Hướng văn bản, Chèn chú thích, Thuộc tính bảng, Tô bóng.",
+    "en": "Version 1.8.1 (Word): right-click the table's ✥ handle (or press and hold on iPad/phones) for the Word 365 table mini toolbar and menu: Insert, Delete Table, Distribute Rows/Columns Evenly, Border Styles, AutoFit, Text Direction, Insert Caption, Table Properties, Shading."
   },
   "android": {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "mandatory": true,
-    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.0/Office-CRM-Android-1.8.0.apk",
+    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.1/Office-CRM-Android-1.8.1.apk",
     "notes": {
-      "vi": "Phiên bản 1.8.0 (Word): ruy-băng như Word 365 với tên nhóm và nút ↘ mở hộp thoại (Bộ nhớ tạm, Phông, Đoạn văn, Kiểu, Thiết lập trang, Chú thích cuối trang, Theo dõi); hộp thoại Phông có thẻ Nâng cao (co giãn, giãn cách, vị trí, kerning, OpenType); ngăn Bộ nhớ tạm, Editor, Phần bổ trợ, Tìm kiếm/Researcher, Khối địa chỉ, Dòng chào hỏi, Khớp trường, Kiểm tra lỗi trộn thư, Di chuyển trang, Xem song song, thẻ Trợ giúp; kéo đổi kích thước và di chuyển bảng; sửa lỗi ghim ruy-băng bị cách xa.",
-      "en": "Version 1.8.0 (Word): Word 365-style ribbon with group names and ↘ dialog launchers; Font dialog Advanced tab; Clipboard pane, Editor, Add-ins, Search/Researcher, Address Block, Greeting Line, Match Fields, Check for Errors, Page Movement, View Side by Side, Help tab; tables can be resized and moved by dragging; fixed the gap when the ribbon is pinned."
+      "vi": "Phiên bản 1.8.1 (Word): bấm chuột phải vào nút ✥ của bảng (hoặc nhấn giữ trên iPad/điện thoại) để mở thanh công cụ nhỏ và menu bảng như Word 365: Chèn, Xóa bảng, Phân bố đều hàng/cột, Kiểu đường viền, Tự khớp, Hướng văn bản, Chèn chú thích, Thuộc tính bảng, Tô bóng.",
+      "en": "Version 1.8.1 (Word): right-click the table's ✥ handle (or press and hold on iPad/phones) for the Word 365 table mini toolbar and menu: Insert, Delete Table, Distribute Rows/Columns Evenly, Border Styles, AutoFit, Text Direction, Insert Caption, Table Properties, Shading."
     }
   }
 }
