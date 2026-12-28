@@ -1,36 +1,36 @@
 {
-  "version": "1.8.3",
+  "version": "1.8.5",
   "mandatory": true,
   "url": {
-    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/Office-CRM-by-Nguyen-Yen-Installer.pkg",
-    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
-    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe",
-    "linuxDeb": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/office-crm_1.8.3_amd64.deb",
-    "linuxDebArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/office-crm_1.8.3_arm64.deb",
-    "linuxRpm": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/office-crm-1.8.3-1.x86_64.rpm",
-    "linuxRpmArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/office-crm-1.8.3-1.aarch64.rpm",
-    "linuxAppImage": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/Office-CRM-1.8.3-x86_64.AppImage",
-    "linuxAppImageArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/Office-CRM-1.8.3-aarch64.AppImage"
+    "mac": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/Office-CRM-by-Nguyen-Yen-Installer.pkg",
+    "win": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/Office-CRM-by-Nguyen-Yen-Setup-x64.exe",
+    "winArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/Office-CRM-by-Nguyen-Yen-Setup-arm64.exe",
+    "linuxDeb": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/office-crm_1.8.5_amd64.deb",
+    "linuxDebArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/office-crm_1.8.5_arm64.deb",
+    "linuxRpm": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/office-crm-1.8.5-1.x86_64.rpm",
+    "linuxRpmArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/office-crm-1.8.5-1.aarch64.rpm",
+    "linuxAppImage": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/Office-CRM-1.8.5-x86_64.AppImage",
+    "linuxAppImageArm64": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/Office-CRM-1.8.5-aarch64.AppImage"
   },
   "notes": {
-    "vi": "Phiên bản 1.8.3 (Word): mở tệp .doc (Word 97-2003) đúng định dạng như Word 365 — bảng không còn bị tách từng hàng, giữ màu nền ô, đường viền, độ rộng cột; bảng lồng nhau; hộp văn bản; hình trong đầu trang; chữ ẩn theo kiểu; cỡ chữ mặc định; mở được các tệp .doc có đối tượng nhúng trước đây báo lỗi.",
-    "en": "Version 1.8.3 (Word): .doc (Word 97-2003) files open with their formatting as in Word 365 — tables are no longer split row by row and keep cell shading, borders and column widths; nested tables; text boxes; header pictures; style-hidden text; default font size; .doc files with embedded objects that failed before now open."
+    "vi": "Phiên bản 1.8.5 (Word): sửa lỗi trang bị xệ — chữ tràn xuống lề dưới, đè lên số trang khi đang gõ tiếng Việt (bộ gõ của macOS); trang luôn được xếp lại đúng; đoạn giãn dòng đơn được chia trang chính xác.",
+    "en": "Version 1.8.5 (Word): fixed pages sagging — text running into the bottom margin over the page number while typing Vietnamese (macOS input method); pages always re-flow correctly; single-spaced paragraphs split across pages correctly."
   },
   "android": {
-    "version": "1.8.3",
+    "version": "1.8.5",
     "mandatory": true,
-    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.3/Office-CRM-Android-1.8.3.apk",
+    "url": "https://github.com/Yencrm/update-office-crm/releases/download/1.8.5/Office-CRM-Android-1.8.5.apk",
     "notes": {
-      "vi": "Phiên bản 1.8.3 (Word): mở tệp .doc (Word 97-2003) đúng định dạng như Word 365 — bảng không còn bị tách từng hàng, giữ màu nền ô, đường viền, độ rộng cột; bảng lồng nhau; hộp văn bản; hình trong đầu trang; chữ ẩn theo kiểu; cỡ chữ mặc định; mở được các tệp .doc có đối tượng nhúng trước đây báo lỗi.",
-      "en": "Version 1.8.3 (Word): .doc (Word 97-2003) files open with their formatting as in Word 365 — tables are no longer split row by row and keep cell shading, borders and column widths; nested tables; text boxes; header pictures; style-hidden text; default font size; .doc files with embedded objects that failed before now open."
+      "vi": "Phiên bản 1.8.5 (Word): sửa lỗi trang bị xệ — chữ tràn xuống lề dưới, đè lên số trang khi đang gõ tiếng Việt (bộ gõ của macOS); trang luôn được xếp lại đúng; đoạn giãn dòng đơn được chia trang chính xác.",
+      "en": "Version 1.8.5 (Word): fixed pages sagging — text running into the bottom margin over the page number while typing Vietnamese (macOS input method); pages always re-flow correctly; single-spaced paragraphs split across pages correctly."
     }
   },
   "sha256": {
-    "linuxDeb": "e7fb0516b1be813792aebb520f4a01a8a355a75583357a55990d8978cd5d9b8e",
-    "linuxDebArm64": "a1a840c90c2d8878ffb22de5b185fd1211a3cd8dc4a224ede477b8f47462a772",
-    "linuxRpm": "34e13b2543ae9e9a81cb61f38e087f30807654dd1e7ae327ee4e578c17020d43",
-    "linuxRpmArm64": "0dc9ccc36c385bec76640ab29a05ee0db8f5e5e991b4c660411c797b1670feac",
-    "linuxAppImage": "ce061d13c40651814fd659faf0decc80eedec4f5b4692b83d1bd7d525340f91f",
-    "linuxAppImageArm64": "2968b1d7a6f3d8a73fa811b20a5441e4e008f000af9d932d79a94193dffc0112"
+    "linuxDeb": "bcbfbc7d222f2c58360d830478dc137c0c2993a75c2a2e4703232cbad6ec4b3f",
+    "linuxDebArm64": "c91faa063f7ebcf737ecfc983575a4014bc628b07831fe957db251fd810483b7",
+    "linuxRpm": "d75b1e07957e6cc1209112a55d8786bdb3c85a9686e2443c3e01a3e4b64eb46f",
+    "linuxRpmArm64": "bbdf9056d81f31c7512c8db2619b8348f9f1d541dc34b444da397e955f978784",
+    "linuxAppImage": "990fc12d4070963b20ac4ff067373b2447f2853af41a4f1270c59c29b998aa89",
+    "linuxAppImageArm64": "fb1e0b80b0feb5d65f5646b6f3592dd969615add7bdd794bf9ba2afc91214bfb"
   }
 }
